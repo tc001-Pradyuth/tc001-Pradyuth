@@ -29,7 +29,7 @@ I then designed the fix strategy: validate inputs early, wrap all writes in a si
 
 ## What I Did Without AI
 
-- Identified majority 14 defects through manual code review
+- Identified majority of the 14 defects through manual code review
 - Designed the transaction strategy (`BEGIN IMMEDIATE` with single commit)
 - Decided on the correct status transition map
 - Chose independent subqueries over JOINs for the report
